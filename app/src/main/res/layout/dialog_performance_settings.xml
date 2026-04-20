@@ -1,0 +1,349 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" >
+
+        <!-- Font Size Section -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Font Size"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_font_size"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:text="16sp"
+            android:textAlignment="center" />
+
+        <SeekBar
+            android:id="@+id/seekbar_font_size"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="36"
+            android:progress="4" />
+
+        <!-- Font Boldness Section -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:layout_marginTop="16dp"
+            android:text="Font Weight"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/radio_group_font_boldness"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" >
+
+            <RadioButton
+                android:id="@+id/radio_light"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Light" />
+
+            <RadioButton
+                android:id="@+id/radio_normal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:checked="true"
+                android:text="Normal" />
+
+            <RadioButton
+                android:id="@+id/radio_bold"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Bold" />
+        </RadioGroup>
+
+        <!-- Scroll Speed Section -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:layout_marginTop="16dp"
+            android:text="Scroll Speed"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_scroll_speed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:text="Speed: 3"
+            android:textAlignment="center" />
+
+        <SeekBar
+            android:id="@+id/seekbar_scroll_speed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="17"
+            android:progress="0" />
+
+        <!-- Auto-scroll Switch -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Auto-scroll"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switch_auto_scroll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true" />
+        </LinearLayout>
+
+        <!-- Background Style Section -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:layout_marginTop="24dp"
+            android:text="Background Style"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/radio_group_background"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+
+            <RadioButton
+                android:id="@+id/radio_solid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Solid" />
+
+            <RadioButton
+                android:id="@+id/radio_gradient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gradient" />
+
+            <RadioButton
+                android:id="@+id/radio_wave"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Wave" />
+
+            <RadioButton
+                android:id="@+id/radio_curve"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Curve" />
+
+            <RadioButton
+                android:id="@+id/radio_circular_waves"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Circular Waves" />
+
+            <RadioButton
+                android:id="@+id/radio_diagonal_stripes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Diagonal Stripes" />
+
+            <RadioButton
+                android:id="@+id/radio_radial_gradient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Radial Gradient" />
+
+            <RadioButton
+                android:id="@+id/radio_overlapping_circles"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Overlapping Circles" />
+
+            <RadioButton
+                android:id="@+id/radio_corner_blend"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Corner Blend" />
+
+            <RadioButton
+                android:id="@+id/radio_horizontal_gradient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Horizontal Gradient" />
+
+            <RadioButton
+                android:id="@+id/radio_multi_gradient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Multi Gradient" />
+
+            <RadioButton
+                android:id="@+id/radio_sunset"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sunset" />
+        </RadioGroup>
+
+        <!-- Background Color Section (for Solid style) -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:layout_marginTop="24dp"
+            android:text="Background Color (for Solid)"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/radio_group_bg_color"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+
+            <RadioButton
+                android:id="@+id/radio_bg_black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Black (White text)" />
+
+            <RadioButton
+                android:id="@+id/radio_bg_maroon"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Maroon" />
+
+            <RadioButton
+                android:id="@+id/radio_bg_brown"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Brown" />
+
+            <RadioButton
+                android:id="@+id/radio_bg_green"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Green" />
+
+            <RadioButton
+                android:id="@+id/radio_bg_purple"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Purple" />
+
+            <RadioButton
+                android:id="@+id/radio_bg_violet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Violet" />
+
+            <RadioButton
+                android:id="@+id/radio_bg_skyblue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sky Blue" />
+        </RadioGroup>
+
+        <!-- Card Color Section -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:layout_marginTop="24dp"
+            android:text="Card Color"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/radio_group_card_color"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+
+            <RadioButton
+                android:id="@+id/radio_muted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Muted" />
+
+            <RadioButton
+                android:id="@+id/radio_vibrant"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Vibrant" />
+
+            <RadioButton
+                android:id="@+id/radio_transparent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Transparent (See Background)" />
+
+            <RadioButton
+                android:id="@+id/radio_custom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Custom" />
+        </RadioGroup>
+
+        <!-- Custom Color Picker -->
+
+        <LinearLayout
+            android:id="@+id/layout_custom_color"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:visibility="gone" >
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16dp"
+                android:text="Pick Color:" />
+
+            <View
+                android:id="@+id/color_preview"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@android:color/white"
+                android:clickable="true"
+                android:focusable="true" />
+        </LinearLayout>
+    </LinearLayout>
+
+</ScrollView>

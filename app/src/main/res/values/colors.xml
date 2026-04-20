@@ -1,0 +1,93 @@
+<resources>
+
+    <color name="gray_900">#FF121212</color>
+    <!-- Purple (keep existing brand colors) -->
+    <color name="purple_200">#FFBB86FC</color> <!-- Light Purple -->
+	<color name="purple_300">#A370F0</color>
+    <color name="purple_500">#FF6200EE</color> <!-- Primary Purple -->
+    <color name="purple_700">#FF3700B3</color> <!-- Dark Purple -->
+
+
+    <!-- Replace Teal with Professional Alternatives -->
+    <color name="indigo_200">#FF9FA8DA</color> <!-- Light Indigo (Accent) -->
+    <color name="indigo_500">#FF283593</color> <!-- Primary Indigo (Replaces Teal 500) -->
+    <color name="indigo_700">#FF1A237E</color> <!-- Dark Indigo (Replaces Teal 700) -->
+	
+	<!-- New Primary colors -->
+	<color name="colorPrimary">#FF6B8E</color> <!-- Coral pink -->
+	<color name="colorPrimaryDark">#D45B77</color>
+	<color name="colorAccent">#4ECDC4</color> <!-- Teal -->
+	
+	<!-- Background and surface -->
+	<color name="background">#FAFAFA</color>
+	<color name="surface">#FFFFFF</color>
+	
+	<!-- Text colors -->
+	<color name="text_primary">#212121</color>
+	<color name="text_secondary">#757575</color>
+	<color name="text_hint">#BDBDBD</color>
+	
+	<!-- Additional colors -->
+	<color name="card_stroke">#EEEEEE</color>
+	<color name="divider">#E0E0E0</color>
+	<color name="success">#4CAF50</color>
+	<color name="warning">#FF9800</color>
+	
+	<color name="card_background">#FFFFFF</color>
+	<color name="selected_background">#E3F2FD</color>
+	<color name="selected_text">#1976D2</color>
+
+
+    <!-- Neutrals -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_600">#FF757575</color> <!-- Secondary Text -->
+    <color name="gray_100">#FFF5F5F5</color> <!-- Background -->
+	<color name="gray_800">#424242</color>
+
+    <color name="green_accent">#4CAF50</color>
+    <color name="red_accent">#F44336</color>
+	
+	<!-- Background style colors (lighter shades for black text) -->
+	<color name="bg_maroon">#E8C5C5</color>
+	<color name="bg_brown">#D7CCC8</color>
+	<color name="bg_green">#C8E6C9</color>
+	<color name="bg_purple">#E1BEE7</color>
+	<color name="bg_violet">#D1C4E9</color>
+	<color name="bg_skyblue">#B3E5FC</color>
+
+    <!-- Section Highlight Colors - Match your highlighting scheme -->
+    <color name="highlight_chorus">#F44336</color> <!-- Red for CHORUS -->
+    <color name="highlight_verse">#2196F3</color> <!-- Blue for VERSE -->
+    <color name="highlight_prechorus">#4CAF50</color> <!-- Green for PRE-CHORUS -->
+    <color name="highlight_bridge">#9C27B0</color> <!-- Purple for BRIDGE -->
+    <color name="highlight_refrain">#FF9800</color> <!-- Orange for REFRAIN -->
+    <color name="highlight_intro">#78909C</color> <!-- Blue Gray for INTRO -->
+    <color name="highlight_outro">#A1887F</color> <!-- Brown for OUTRO -->
+	
+	<!-- Indigo (main theme) -->
+	<color name="indigo_300">#7986CB</color>
+	<color name="indigo_350">#6F7FCC</color>
+	<color name="indigo_400">#5C6BC0</color>
+	<color name="indigo_450">#FF4E5CB4</color>
+	<color name="indigo_accent">#536DFE</color>
+	<color name="indigo_800_translucent">#303F9F80</color>
+	
+	<!-- Maroon (secondary) -->
+	<color name="maroon_300">#B84A5B</color>
+	<color name="maroon_400">#9B2E3C</color>
+	<color name="maroon_450">#FF8C2533</color>
+	<color name="maroon_500">#FF781D2A</color>
+	<color name="maroon_700">#FF57131C</color>
+	<color name="maroon_accent">#C2185B</color>
+	
+	<!-- Sky Blue (accent) -->
+	<color name="sky_300">#4FC3F7</color>
+	<color name="sky_350">#42B7F5</color>
+	<color name="sky_400">#29B6F6</color>
+	<color name="sky_450">#FF1CA7E6</color>
+	<color name="sky_500">#FF1698D5</color>
+	<color name="sky_700">#FF0D7BAE</color>
+	<color name="sky_accent">#03A9F4</color>
+
+</resources>
